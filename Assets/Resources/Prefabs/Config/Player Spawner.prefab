@@ -50,15 +50,21 @@ MonoBehaviour:
     - Prefab:
         RawGuidValue: 000859117b69a0447ae55efd88003215
       Position: {fileID: 663733429861384795}
+      PlayerType: 2
     - Prefab:
         RawGuidValue: 4722f3509bc262840837d60ce03281ae
       Position: {fileID: 5594336228837503645}
+      PlayerType: 0
     - Prefab:
         RawGuidValue: b81b2bfc9defbdb4f859c6de377aff99
       Position: {fileID: 8436676669009603934}
+      PlayerType: 1
     - Prefab:
         RawGuidValue: 1816a04caa85ffd438b267a0c3c61d63
       Position: {fileID: 6261354746782336296}
+      PlayerType: 3
+  _botPrefab:
+    RawGuidValue: c3a91e7b4d2f48e6a0b15c9d7e3f2815
 --- !u!1 &2453895565421579772
 GameObject:
   m_ObjectHideFlags: 0

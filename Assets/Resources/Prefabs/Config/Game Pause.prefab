@@ -66,4 +66,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::General.Match.StateManagement.GamePauseState
   _IsGamePaused:
-    RawValue: 0
+    RawValue: 1

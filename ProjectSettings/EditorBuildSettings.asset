@@ -26,5 +26,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/MiniGames/JumpIt.unity
     guid: e7907e976e4da2f43a7d4ae793c53a96
+  - enabled: 1
+    path: Assets/Scenes/Final.unity
+    guid: 6c30bc6ebe400144aa742084d5cc9176
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: a0797a427e7ab9a478ba56cfe55decd0, type: 3}

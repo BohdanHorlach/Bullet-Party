@@ -175,7 +175,7 @@ MonoBehaviour:
   _view: {fileID: 6424857569320645851}
   _acceleration: 0.5
   _deceleration: 1
-  _startDelay: 0
+  _startDelay: 1.25
 --- !u!1 &5028654758207780972
 GameObject:
   m_ObjectHideFlags: 0

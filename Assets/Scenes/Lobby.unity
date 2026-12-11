@@ -1529,6 +1529,8 @@ MonoBehaviour:
       Value: 0
     - Key: 3
       Value: 0
+  _LastRoundScore:
+    _items: []
 --- !u!4 &1964507187
 Transform:
   m_ObjectHideFlags: 0

@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6318242398219998280}
   - component: {fileID: 6700731751352522128}
   - component: {fileID: 6511902143370372120}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Turel Bullet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -69,7 +69,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7b864d4c5c53ec94a80ab2d56f8dce19, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::General.Bullet.BulletMovement
-  _speed: 15
+  _speed: 8
   _smoothTime: 0.05
 --- !u!114 &6511902143370372120
 MonoBehaviour:
@@ -95,7 +95,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7118442268198248603}
   - component: {fileID: 5691876904037837267}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Square
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -189,7 +189,7 @@ GameObject:
   - component: {fileID: 4007470213930201249}
   - component: {fileID: 2565734539334068662}
   - component: {fileID: 7033081944123364190}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Collider
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -140,6 +140,7 @@ MonoBehaviour:
   _player: {fileID: 8826353826766230134}
   _bulletPool: {fileID: 2786960925189377226}
   _bulletType: 2
+  _isBot: 0
 --- !u!114 &2786960925189377226
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -221,6 +222,7 @@ GameObject:
   - component: {fileID: 6195143247228199603}
   - component: {fileID: 5102001101}
   - component: {fileID: 5102001102}
+  - component: {fileID: 5102001103}
   m_Layer: 3
   m_Name: PlayerPrefab - Blue
   m_TagString: Untagged
@@ -270,6 +272,7 @@ MonoBehaviour:
   - {fileID: 7172264203250484289}
   - {fileID: 6195143247228199603}
   - {fileID: 5102001102}
+  - {fileID: 5102001103}
   - {fileID: 6430730144655088532}
   - {fileID: 2786960925189377226}
   ForceRemoteRenderTimeframe: 0
@@ -371,6 +374,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b789e35cde8b27d49b291fd3d5f5a174, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _jumpSafeHeight: 0.55
   _knockback: {fileID: 582219343841886221}
   _rigidbody: {fileID: 4560869829986032922}
   _speed: 8
@@ -444,3 +448,15 @@ MonoBehaviour:
   _flicker: {fileID: 5102001101}
   _collider: {fileID: 3984043645818725295}
   _duration: 0.5
+--- !u!114 &5102001103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9102681194792186289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d4c8a1e2b7f49e0a5c3d8f1e9b04a72, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::General.Match.Participant

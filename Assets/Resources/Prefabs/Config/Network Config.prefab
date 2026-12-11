@@ -499,6 +499,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::General.Match.StateManagement.MatchCompletedHandler
   _pauseTime: 2
   _lobbySceneIndex: 2
+  _finalSceneIndex: 6
+  _scoreRewards: {fileID: 11400000, guid: 9d1a4c7e2b6f48a0c5e3d8b1f0a74c92, type: 2}
 --- !u!1 &7613588317472290031
 GameObject:
   m_ObjectHideFlags: 0
